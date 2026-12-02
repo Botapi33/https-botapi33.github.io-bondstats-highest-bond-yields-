@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01T07:58:37.232173Z",
+    "lastUpdated": "2026-12-02T09:35:32.746335Z",
     "source": "BondStats Yield Curve Feed",
     "type": "sovereign_yield_curve"
   },
@@ -8,20 +8,20 @@
     "united_states": {
       "label": "United States",
       "curve": {
-        "3M": 4.05,
-        "6M": 4.18,
-        "1Y": 4.46,
-        "2Y": 4.74,
-        "5Y": 4.93,
-        "10Y": 5.13,
-        "30Y": 5.47
+        "3M": 4.12,
+        "6M": 4.25,
+        "1Y": 4.52,
+        "2Y": 4.68,
+        "5Y": 4.77,
+        "10Y": 4.97,
+        "30Y": 5.34
       },
       "metrics": {
-        "slope_2s10s": 0.39,
-        "slope_10s30s": 0.34,
+        "slope_2s10s": 0.29,
+        "slope_10s30s": 0.37,
         "inverted": false
       },
-      "date": "2026-10-01"
+      "date": "2026-11-01"
     }
   }
 }
